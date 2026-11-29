@@ -6,6 +6,8 @@ It teaches the accounting cycle. Users can record journal entries, and the app a
 
 
 
+
+
 FEATURES
 
 Journal - Add, edit, delete, and search journal entries. Supports adjusting entries and custom accounts.
@@ -17,6 +19,8 @@ Worksheet - Includes Trial Balance, Adjustments, Adjusted Trial Balance, Income 
 Export - Export Journal, Ledger, and Worksheet to CSV. Export Worksheet to Excel and PDF.
 
 Safety - Automatic saving, timestamped backups, corrupted-file protection, Validate Data, and Backup Manager.
+
+
 
 
 
@@ -32,9 +36,13 @@ Optional: reportlab for PDF export.
 
 
 
+
+
 RUN
 
 python main.py
+
+
 
 
 
@@ -49,6 +57,8 @@ Only the newest 20 backups are kept.
 Corrupted data files are preserved and not automatically deleted.
 
 To restore a backup, close the app and rename the backup file to accounting_data.json.
+
+
 
 
 
@@ -73,6 +83,8 @@ grid_table.py - Worksheet table.
 style.py - Application design.
 
 about_tab.py - About information.
+
+
 
 
 
